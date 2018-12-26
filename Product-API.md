@@ -101,17 +101,19 @@ This page contains information on how to use the Product API
 	"New product created!"
 	```
 
-## Editing a category
+## Editing a product
 
-- Route: **/categories/:categoryId**
+- Route: **/products/:productId**
 
 - Method: **PUT**
 
 - Required parameters / body: **yes**
-	- Parameter: categoryId - specifies which category to edit
+	- Parameter: categoryId - specifies which product to edit
 	- Body:
-		- Name of category (String)
-		- Image of category (URL)
+		- Name (String)
+		- Description (String)
+		- Image (URL)
+		- Categories (Array of category Ids)
 
 - Requires authorization: **yes**
 
@@ -121,36 +123,44 @@ This page contains information on how to use the Product API
 		- Body:
 	```json
 	{
-		"name": "New burgers",
-		"image": "https://some-images.com/new-burgers.png",
+		"name": "New Hamburger",
+		"description": "New Tasty hamburger with 100% real meat!",
+		"image": "https://some-images.com/hamburger.png",
+		"price": 4.99,
+		"categories": [
+			{
+				"id": 2
+			},
+			{
+				"id": 3
+			}
+		]
 	}
 	```
 
 	- Response:
 
 	```json
-	"Category updated!"
+	"Product updated!"
 	```
 
 ## Deleting a category
 
-- Route: **/categories/:categoryId**
+- Route: **/products/:productId**
 
 - Method: **DELETE**
 
 - Required parameters / body: **yes**
-	- Parameter: categoryId - specifies which category to delete
+	- Parameter: categoryId - specifies which product to delete
 
 - Requires authorization: **yes**
 
-- Notes: Will only delete the products if they don't belong to any other category
-
 - Example:
 	- Request:
-		- **DELETE** at `http://localhost:8000/categories/2`
+		- **DELETE** at `http://localhost:8000/products/2`
 
 	- Response:
 
 	```json
-	"Category deleted!"
+	"Product deleted!"
 	```
