@@ -36,15 +36,15 @@ This page contains information on how to use the Category API
 - Method: **GET**
 
 - Required parameters / body: **yes**
-	- Parameters: categoryId - specifies which category to get
+	- Parameter: categoryId - specifies which category to get
 
 - Requires authorization: **no**
 
 - Example:
 	- Request:
 		- **GET** at `http://localhost:8000/categories/2`
-
-		- Response:
+		
+	- Response:
 	```json
 	{
 		"name": "Burgers",
@@ -97,3 +97,56 @@ This page contains information on how to use the Category API
 	"New category created!"
 	```
 
+## Editing a category
+
+- Route: **/categories/:categoryId**
+
+- Method: **PUT**
+
+- Required parameters / body: **yes**
+	- Parameter: categoryId - specifies which category to edit
+	- Body:
+		- Name of category (String)
+		- Image of category (URL)
+
+- Requires authorization: **yes**
+
+- Example:
+	- Request:
+		- **PUT** at `http://localhost:8000/categories/2`
+		- Body:
+	```json
+	{
+		"name": "New burgers",
+		"image": "https://some-images.com/new-burgers.png",
+	}
+	```
+
+	- Response:
+
+	```json
+	"Category updated!"
+	```
+
+## Deleting a category
+
+- Route: **/categories/:categoryId**
+
+- Method: **DELETE**
+
+- Required parameters / body: **yes**
+	- Parameter: categoryId - specifies which category to delete
+
+- Requires authorization: **yes**
+
+- Notes: Will only delete the products if they don't belong to any other category
+
+- Example:
+	- Request:
+		- **DELETE** at `http://localhost:8000/categories/2`
+
+	- Response:
+
+	```json
+	"Category deleted!"
+	```
