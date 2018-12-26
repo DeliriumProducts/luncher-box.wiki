@@ -73,8 +73,8 @@ This page contains information on how to use the Category API
 
 - Required parameters / body: **yes**
 	- Body:
-		- Name (String)
-		- Image (URL)
+		- Name (String) - must be between 4 and 50 characters long
+		- Image (URL) - must be a valid URL
 
 - Requires authorization: **yes**
 
@@ -104,8 +104,8 @@ This page contains information on how to use the Category API
 - Required parameters / body: **yes**
 	- Parameter: categoryId - specifies which category to edit
 	- Body:
-		- Name (String)
-		- Image (URL)
+		- Name (String) - must be between 4 and 50 characters long
+		- Image (URL) - must be a valid URL
 
 - Requires authorization: **yes**
 
