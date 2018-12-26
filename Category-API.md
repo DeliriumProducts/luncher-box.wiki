@@ -1,5 +1,3 @@
-# Category API
-
 This page contains information on how to use the Category API
 
 ## Getting all categories
