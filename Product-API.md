@@ -18,18 +18,18 @@ This page contains information on how to use the Product API
 	- Response:
 	```json
 	[
-			{
-				"name": "Hamburger",
-				"description": "Tasty hamburger with 100% real meat!",
-				"image": "https://some-images.com/hamburger.png",
-				"price": 4.99
-			},
-			{
-				"name": "Cheeseburger",
-				"description": "Tasty Cheeseburger with 100% real cheese!",
-				"image": "https://some-images.com/cheeseburger.png",
-				"price": 8.99
-			}
+		{
+			"name": "Hamburger",
+			"description": "Tasty hamburger with 100% real meat!",
+			"image": "https://some-images.com/hamburger.png",
+			"price": 4.99
+		},
+		{
+			"name": "Cheeseburger",
+			"description": "Tasty Cheeseburger with 100% real cheese!",
+			"image": "https://some-images.com/cheeseburger.png",
+			"price": 8.99
+		}
 	]
 	```
 
