@@ -19,6 +19,14 @@ This is the documentation for the rewrite of luncher-box. The older and unfinish
 sudo systemctl start mysqld
 ```
 
+3. Create a database using the **MySQL** / **MariaDB** CLI
+```sh
+mysql -u root -p
+```
+```sql
+CREATE DATABASE luncherbox CHARACTER SET UTF8 COLLATE UTF8_GENERAL_CI;
+```
+
 3. Install all the dependencies using your package manager of choice (**yarn** or **npm**)
 
 ```sh
