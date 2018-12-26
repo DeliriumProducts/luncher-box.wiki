@@ -25,7 +25,7 @@ This page contains information on how to use the Category API
 		{
 			"name": "Soups",
 			"image": "https://some-images.com/soup.png"
-		},
+		}
 	]
 	```
 
@@ -61,7 +61,7 @@ This page contains information on how to use the Category API
 				"description": "Tasty Cheeseburger with 100% real cheese!",
 				"image": "https://some-images.com/cheeseburger.png",
 				"price": 8.99
-			},
+			}
 		]
 	}
 	```
