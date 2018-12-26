@@ -65,10 +65,10 @@ This page contains information on how to use the Product API
 
 - Required parameters / body: **yes**
 	- Body:
-		- Name (String)
-		- Description (String)
-		- Image (URL)
-		- Categories (Array of category Ids)
+		- Name (String)- must be between 4 and 50 characters long
+		- Description (String) must be between 5 and 255 characters long
+		- Image (URL) - must be a valid URL, from 5 to 255 characters long
+		- Categories (Array of category Ids) - must be existing categories, with the syntax given in the example section
 
 - Requires authorization: **yes**
 
@@ -108,10 +108,10 @@ This page contains information on how to use the Product API
 - Required parameters / body: **yes**
 	- Parameter: productId - specifies which product to edit
 	- Body:
-		- Name (String)
-		- Description (String)
-		- Image (URL)
-		- Categories (Array of category Ids)
+		- Name (String)- must be between 4 and 50 characters long
+		- Description (String) must be between 5 and 255 characters long
+		- Image (URL) - must be a valid URL, from 5 to 255 characters long
+		- Categories (Array of category Ids) - must be existing categories, with the syntax given in the example section
 
 - Requires authorization: **yes**
 
