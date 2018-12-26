@@ -60,7 +60,7 @@ This page contains information on how to use the User API
 
 - Required parameters / body: **yes**
 	- Body:
-		- Email (String) - must be a valid emai
+		- Email (String) - must be a valid email and must be registered already
 		- Password (URL) - must match with the one in the database
 
 - Requires authorization: **no**
