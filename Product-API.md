@@ -1,5 +1,3 @@
-# Product API
-
 This page contains information on how to use the Product API
 
 ## Getting all products
