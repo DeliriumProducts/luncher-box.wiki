@@ -137,7 +137,7 @@ This page contains information on how to use the Category API
 
 - Requires authorization: **yes**
 
-- Notes: Will only delete the products if they don't belong to any other category
+- Note: will only delete the products if they don't belong to any other category
 
 - Example:
 	- Request:
