@@ -10,24 +10,26 @@ This page contains information on how to use the Category API
 
 - Required parameters / body: **no**
 
+- Requires authorization: **no**
+
 - Example:
 	- Request:
 		- **GET** at `http://localhost:8000/categories/`
 	- Response:
-```json
-[
-	{
-		"name": "Burgers",
-		"image": "https://some-images.com/burgers.png"
-	},
-	{
-		"name": "Soups",
-		"image": "https://some-images.com/soup.png"
-	},
-]
-```
+	```json
+	[
+		{
+			"name": "Burgers",
+			"image": "https://some-images.com/burgers.png"
+		},
+		{
+			"name": "Soups",
+			"image": "https://some-images.com/soup.png"
+		},
+	]
+	```
 
-## Getting a certain category + Its products
+## Getting a certain category + its products
 
 - Route: **/categories/:categoryId**
 
@@ -36,31 +38,62 @@ This page contains information on how to use the Category API
 - Required parameters / body: **yes**
 	- Parameters: categoryId - specifies which category to get
 
-- Example
+- Requires authorization: **no**
+
+- Example:
 	- Request:
 		- **GET** at `http://localhost:8000/categories/2`
 
+		- Response:
+	```json
+	{
+		"name": "Burgers",
+		"image": "https://some-images.com/burgers.png",
+		"products": [
+			{
+				"name": "Hamburger",
+				"description": "Tasty hamburger with 100% real meat!",
+				"image": "https://some-images.com/hamburger.png",
+				"price": 4.99
+			},
+			{
+				"name": "Cheeseburger",
+				"description": "Tasty Cheeseburger with 100% real cheese!",
+				"image": "https://some-images.com/cheeseburger.png",
+				"price": 8.99
+			},
+		]
+	}
+	```
+
+
+## Creating a category
+
+- Route: **/categories/**
+
+- Method: **POST**
+
+- Required parameters / body: **yes**
+	- Body:
+		- Name of category (String)
+		- Image of category (URL)
+
+- Requires authorization: **yes**
+
+- Example:
+	- Request:
+		- **POST** at `http://localhost:8000/categories/`
+		- Body:
+	```json
+	{
+		"name": "Burgers",
+		"image": "https://some-images.com/burgers.png",
+	}
+	```
+
 	- Response:
-```json
-{
-	"name": "Burgers",
-	"image": "https://some-images.com/burgers.png",
-	"products": [
-		{
-			"name": "Hamburger",
-			"description": "Tasty hamburger with 100% real meat!",
-			"image": "https://some-images.com/hamburger.png",
-			"price": 4.99
-		},
-		{
-			"name": "Cheeseburger",
-			"description": "Tasty Cheeseburger with 100% real cheese!",
-			"image": "https://some-images.com/cheeseburger.png",
-			"price": 8.99
-		},
-	]
-}
-```
 
-
+	```json
+	"New category created!"
+	```
 
