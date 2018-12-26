@@ -108,7 +108,7 @@ This page contains information on how to use the Product API
 - Method: **PUT**
 
 - Required parameters / body: **yes**
-	- Parameter: categoryId - specifies which product to edit
+	- Parameter: productId - specifies which product to edit
 	- Body:
 		- Name (String)
 		- Description (String)
@@ -144,14 +144,14 @@ This page contains information on how to use the Product API
 	"Product updated!"
 	```
 
-## Deleting a category
+## Deleting a product
 
 - Route: **/products/:productId**
 
 - Method: **DELETE**
 
 - Required parameters / body: **yes**
-	- Parameter: categoryId - specifies which product to delete
+	- Parameter: productId - specifies which product to delete
 
 - Requires authorization: **yes**
 
