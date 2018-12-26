@@ -75,8 +75,8 @@ This page contains information on how to use the Category API
 
 - Required parameters / body: **yes**
 	- Body:
-		- Name of category (String)
-		- Image of category (URL)
+		- Name (String)
+		- Image (URL)
 
 - Requires authorization: **yes**
 
@@ -106,8 +106,8 @@ This page contains information on how to use the Category API
 - Required parameters / body: **yes**
 	- Parameter: categoryId - specifies which category to edit
 	- Body:
-		- Name of category (String)
-		- Image of category (URL)
+		- Name (String)
+		- Image (URL)
 
 - Requires authorization: **yes**
 
