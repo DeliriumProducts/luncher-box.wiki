@@ -6,7 +6,10 @@ This page contains information on how to use the Product API
 
 - Method: **GET**
 
-- Required parameters / body: **no**
+- Required parameters / body: **optional**
+    - Query Parameters:
+        - page?: which page to take products from (default is 1)
+        - amount?: amount of products to get (default is 25)
 
 - Requires authorization: **no**
 
