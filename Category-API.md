@@ -6,7 +6,10 @@ This page contains information on how to use the Category API
 
 - Method: **GET**
 
-- Required parameters / body: **no**
+- Required parameters / body: **optional**
+    - Query Parameters:
+        - page?: which page to take categories from (default is 1)
+        - amount?: amount of categories to get (default is 25)
 
 - Requires authorization: **no**
 
