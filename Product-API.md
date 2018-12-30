@@ -8,8 +8,8 @@ This page contains information on how to use the Product API
 
 - Required parameters / body: **optional**
     - Query Parameters:
-        - page?: which page to take products from (default is 1)
-        - amount?: amount of products to get (default is 25)
+        - page?: which page to take products from (if not set, the API will return all products)
+        - amount?: amount of products to get (if not set, the API will return all products)
 
 - Requires authorization: **no**
 
