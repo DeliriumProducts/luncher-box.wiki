@@ -8,8 +8,8 @@ This page contains information on how to use the Category API
 
 - Required parameters / body: **optional**
     - Query Parameters:
-        - page?: which page to take categories from (default is 1)
-        - amount?: amount of categories to get (default is 25)
+        - page?: which page to take categories from (if not set, the API will return all categories)
+        - amount?: amount of categories to get (if not set, the API will return all categories)
 
 - Requires authorization: **no**
 
