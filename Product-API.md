@@ -10,6 +10,7 @@ This page contains information on how to use the Product API
     - Query Parameters:
         - page?: which page to take products from (if not set, the API will return all products)
         - amount?: amount of products to get (if not set, the API will return all products)
+		- since?: last product Id to get products after (if not set, the API will return all products)
 
 - Requires authorization: **no**
 
