@@ -10,6 +10,7 @@ This page contains information on how to use the Category API
     - Query Parameters:
         - page?: which page to take categories from (if not set, the API will return all categories)
         - amount?: amount of categories to get (if not set, the API will return all categories)
+		- since?: last category Id to get categories after (if not set, the API will return all categories)
 
 - Requires authorization: **no**
 
