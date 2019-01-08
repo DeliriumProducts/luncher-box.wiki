@@ -39,6 +39,8 @@ This page contains information on how to use the Category API
 
 - Required parameters / body: **yes**
 	- Parameter: categoryId - specifies which category to get
+    - Query Parameters:
+        - relations?: whether to get nested relations or not
 
 - Requires authorization: **no**
 
