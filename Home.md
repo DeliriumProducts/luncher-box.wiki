@@ -77,10 +77,10 @@ BACKEND_URL=http://localhost:8000
 - Backend
 ```sh
 cd backend
-yarn start # for development
+yarn dev # for development
 yarn prod # for production
 
-npm run start # for development
+npm run dev # for development
 npm run prod # for production
 ```
 
