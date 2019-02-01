@@ -38,7 +38,7 @@ yarn # for yarn
 npm install # for npm
 ```
 
-4. Fill in the .env variables in the **backend** and **frontend** directories
+4. Fill in the .env variables
 
 - Backend .env variables
 ```bash
@@ -66,10 +66,6 @@ OWNER_PASS=123456
 VERIFIER_EMAIL=owner@foo.com
 # Location of the frontend
 FRONTEND_URL=http://localhost:3000
-```
-
-- Frontend .env variables
-```sh
 # Location of the backend
 BACKEND_URL=http://localhost:8000
 ```
