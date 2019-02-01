@@ -26,7 +26,9 @@ sudo systemctl start redis
 mysql -u root -p
 ```
 ```sql
-CREATE DATABASE luncherbox CHARACTER SET UTF8 COLLATE UTF8_GENERAL_CI;
+CREATE DATABASE luncherbox-dev CHARACTER SET UTF8 COLLATE UTF8_GENERAL_CI;
+CREATE DATABASE luncherbox-test CHARACTER SET UTF8 COLLATE UTF8_GENERAL_CI;
+CREATE DATABASE luncherbox-prod CHARACTER SET UTF8 COLLATE UTF8_GENERAL_CI;
 ```
 
 3. Install all the dependencies using your package manager of choice (**yarn** or **npm**)
