@@ -18,7 +18,7 @@ This is the documentation for the rewrite of luncher-box. The older and unfinish
 
 ```sh
 sudo systemctl start mysqld
-sudo sytemctl start redis
+sudo systemctl start redis
 ```
 
 3. Create a database using the **MySQL** / **MariaDB** CLI
