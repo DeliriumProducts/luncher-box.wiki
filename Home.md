@@ -40,7 +40,6 @@ npm install # for npm
 
 4. Fill in the .env variables
 
-- Backend .env variables
 ```bash
 # Used as secret for hashing sessions
 SESSION_SECRET=example-secret
