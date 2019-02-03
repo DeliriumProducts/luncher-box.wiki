@@ -100,7 +100,21 @@ This page contains information on how to use the Product API
 	- Response:
 
 	```json
-	"New product created!"
+	{
+    	"name": "Hamburger",
+    	"description": "Tasty hamburger with 100% real meat!",
+   		"image": "https://some-images.com/hamburger.png",
+    	"price": 4.99,
+    	"categories": [
+        	{
+            	"id": 1
+        	},
+        	{
+            	"id": 2
+        	}
+    	],
+    	"id": 21
+	}
 	```
 
 ## Editing a product
@@ -143,7 +157,21 @@ This page contains information on how to use the Product API
 	- Response:
 
 	```json
-	"Product updated!"
+	{
+    	"name": "New Hamburger",
+    	"description": "New Tasty hamburger with 100% real meat!",
+    	"image": "https://some-images.com/hamburger.png",
+    	"price": 4.99,
+    	"categories": [
+        	{
+            	"id": 2
+        	},
+        	{
+            	"id": 3
+        	}
+    	],
+    	"id": 21
+	}
 	```
 
 ## Deleting a product
