@@ -23,25 +23,14 @@ When trying to create or update any entity (category, product or user), and the 
 
 - Example
 	```json
-		{
+	{
     	"errors": [
-        	{
-            	"Product name": [
-                	{
-                    	"length": "name must be longer than or equal to 4 characters"
-	                }
-    	        ]
-	        },
-    	    {
-        	    "Product image": [
-            	    {
-	                    "length": "image must be longer than or equal to 5 characters",
-    	                "isUrl": "image must be an URL address"
-        	        }
-	            ]
-    	    }
+				"name must be longer than or equal to 4 characters",
+				"image must be longer than or equal to 5 characters", 
+			    "image must be an URL address"
 	    ],
-    	"name": "Product not valid!"
+    	"name": "Product not valid!",
+		"message": "NotValidError"
 	}
 	```
 
