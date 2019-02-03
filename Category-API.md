@@ -91,14 +91,18 @@ This page contains information on how to use the Category API
 	```json
 	{
 		"name": "Burgers",
-		"image": "https://some-images.com/burgers.png",
+		"image": "https://some-images.com/burgers.png"
 	}
 	```
 
 	- Response:
 
 	```json
-	"New category created!"
+	{
+    	"name": "Burgers",
+    	"image": "https://some-images.com/burgers.png",
+    	"id": 11
+	}
 	```
 
 ## Editing a category
@@ -121,8 +125,9 @@ This page contains information on how to use the Category API
 		- Body:
 	```json
 	{
-		"name": "New burgers",
-		"image": "https://some-images.com/new-burgers.png",
+    	"name": "New Burgers",
+    	"image": "https://some-images.com/burgers.png",
+    	"id": 2
 	}
 	```
 
