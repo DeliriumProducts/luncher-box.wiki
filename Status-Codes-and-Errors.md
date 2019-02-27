@@ -11,7 +11,8 @@ When trying to get, update or delete any entity (category, product or user), and
 - Example:
 	```json
 	{
-    	"name": "Category not found!"
+		"name": "NotFoundError",
+    	"message": "Category not found!"
 	}
 	```
 
@@ -43,6 +44,7 @@ When trying to create any entity (users in our case), with some of the provided 
 - Example:
 	```json
 	{
-    	"name": "Duplicate User entry!"
+		"name": "DuplicateError",
+    	"message": "Duplicate User entry!"
 	}
 	```
