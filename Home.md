@@ -43,8 +43,6 @@ npm install # for npm
 ```bash
 # Used as secret for hashing sessions
 SESSION_SECRET=example-secret
-# The name of the database
-DB_NAME=luncherbox
 # The location of the database
 DB_HOST=localhost
 # Default port for MySQL / MariaDB
