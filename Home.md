@@ -64,7 +64,7 @@ VERIFIER_EMAIL=owner@foo.com
 # Port of frontend
 FRONTEND_PORT=3000
 # Port of backend
-BACKEND_URL=8000
+BACKEND_PORT=8000
 # Location of the frontend
 FRONTEND_URL=http://localhost:3000
 # Location of the backend
