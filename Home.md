@@ -62,14 +62,15 @@ OWNER_PASS=123456
 # Verifications will be sent to this email
 VERIFIER_EMAIL=owner@foo.com
 # Port of frontend
-FRONTEND_PORT=3000
+FRONTEND_PORT=30
 # Port of backend
 BACKEND_PORT=8000
-# Location of the frontend
+# Location to the frontend
 FRONTEND_URL=http://localhost:3000
-# Location of the backend
+# Location to the backend
 BACKEND_URL=http://localhost:8000
-
+# Location to the socket connection
+SOCKET_URL=http://localhost:8000
 ```
 
 5. Start the backend and frontend servers on seperate terminals using your package manager of choice (**yarn** or **npm**)
