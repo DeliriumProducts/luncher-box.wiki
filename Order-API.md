@@ -59,54 +59,6 @@ This page contains information on how to use the Order API
     ]
 	```
 
-## Getting specific orders
-
-- Route: **/orders/specific**
-
-- Method: **GET**
-
-- Required parameters / body: **yes**
-    - Query Parameters:
-        - id: info about which order to get (if you want info about multiple orders just repeat `id` - `?id=<some-id>&id=<some-different-id>&id=<some-other-id>`
-
-- Requires authorization: **no**
-
-- Example:
-	- Request:
-		- **GET** at `http://localhost:8000/orders/specific?id=89e3c2fc-77a8-4227-9cfd-13cc957f1ed8`
-		
-	- Response:
-	```json
-    [
-        {
-            "products": [
-                {
-                    "id": 13,
-                    "name": "Blood Bear",
-                    "description": "The best red wine.",
-                    "image": "https://i.imgur.com/ibZbu9m.png",
-                    "price": 1.99,
-                    "quantity": 2
-                },
-                {
-                    "id": 18,
-                    "name": "Baklava",
-                    "description": "A Turkish delicious dessert",
-                    "image": "https://www.fifteenspatulas.com/wp-content/uploads/2012/03/Baklava-Fifteen-Spatulas-11.jpg",
-                    "price": 3.99,
-                    "quantity": 3
-                }
-            ],
-            "comment": "dd",
-            "table": "wtf",
-            "state": 0,
-            "id": "89e3c2fc-77a8-4227-9cfd-13cc957f1ed8",
-            "customerId": "E-CXYsPJICpkfjZIAAAN"
-        }
-    ]
-	```
-
-
 ## Placing an order
 
 - Message: **place_order**
