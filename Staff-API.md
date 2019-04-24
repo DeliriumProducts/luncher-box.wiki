@@ -1,4 +1,45 @@
-This page contains information on how to use the User API
+This page contains information on how to use the Staff API
+
+## Getting all staff members
+
+- Route: **/staff**
+
+- Method: **GET**
+
+- Required parameters / body: **optional**
+    - Query Parameters:
+        - page?: which page to take staff members from (if not set, the API will return all staff members)
+        - limit?: amount of staff member to get (if not set, the API will return all staff members)
+
+- Requires authorization: **yes (Admin)**
+
+- Example:
+	- Request:
+		- **GET** at `http://localhost:8000/staff`
+	- Response:
+	```json
+    [
+        {
+            "role": "Waiter",
+            "name": "Ivancho",
+            "email": "ivancho99@deliriumproducts.me",
+            "isVerified": false
+        },
+        {
+            "role": "Admin",
+            "name": "LuncherBox Admin User",
+            "email": "admin@deliriumproducts.me",
+            "isVerified": true
+        },
+        {
+            "role": "Cook",
+            "name": "Slavi Trifonov",
+            "email": "slavi@kukubend.bg",
+            "isVerified": true
+        }
+    ]
+	```
+
 
 ## Checking if you are authenticated
 
