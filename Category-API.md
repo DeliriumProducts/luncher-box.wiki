@@ -16,7 +16,7 @@ This page contains information on how to use the Category API
 
 - Example:
 	- Request:
-		- **GET** at `http://localhost:8000/categories/`
+		- **GET** at `http://localhost:8000/categories`
 	- Response:
 	```json
 	[
@@ -86,7 +86,7 @@ This page contains information on how to use the Category API
 
 - Example:
 	- Request:
-		- **POST** at `http://localhost:8000/categories/`
+		- **POST** at `http://localhost:8000/categories`
 		- Body:
 	```json
 	{
