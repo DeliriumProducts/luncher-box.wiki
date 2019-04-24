@@ -73,7 +73,7 @@ This page contains information on how to use the Category API
 
 ## Creating a category
 
-- Route: **/categories/**
+- Route: **/categories**
 
 - Method: **POST**
 
