@@ -2,7 +2,7 @@ This page contains information on how to use the User API
 
 ## Checking if you are authenticated
 
-- Route: **/auth/**
+- Route: **/employee/auth/**
 
 - Method: **GET**
 
@@ -12,7 +12,7 @@ This page contains information on how to use the User API
 
 - Example:
 	- Request:
-		- **GET** at `http://localhost:8000/auth/`
+		- **GET** at `http://localhost:8000/employee/auth/`
 	- Response:
 	```json
 	true
@@ -20,7 +20,7 @@ This page contains information on how to use the User API
 
 ## Registering a user
 
-- Route: **/auth/register**
+- Route: **/employee/auth/register**
 
 - Method: **POST**
 
@@ -38,7 +38,7 @@ This page contains information on how to use the User API
 
 - Example:
 	- Request:
-		- **POST** at `http://localhost:8000/auth/register`
+		- **POST** at `http://localhost:8000/employee/auth/register`
 		- Body:
 	```json
 	{
@@ -54,7 +54,7 @@ This page contains information on how to use the User API
 
 
 ## Logging in a user
-- Route: **/auth/login/**
+- Route: **/employee/auth/login/**
 
 - Method: **POST**
 
@@ -67,7 +67,7 @@ This page contains information on how to use the User API
 
 - Example:
 	- Request:
-		- **POST** at `http://localhost:8000/auth/login/`
+		- **POST** at `http://localhost:8000/employee/auth/login/`
 		- Body:
 	```json
 	{
@@ -83,7 +83,7 @@ This page contains information on how to use the User API
 	```
 
 ## Logging out a user
-- Route: **/auth/logout/**
+- Route: **/employee/auth/logout/**
 
 - Method: **GET**
 
@@ -93,7 +93,7 @@ This page contains information on how to use the User API
 
 - Example:
 	- Request:
-		- **GET** at `http://localhost:8000/auth/logout/`
+		- **GET** at `http://localhost:8000/employee/auth/logout/`
 	- Response:
 
 	```json
