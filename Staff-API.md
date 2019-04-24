@@ -2,7 +2,7 @@ This page contains information on how to use the User API
 
 ## Checking if you are authenticated
 
-- Route: **/employee/auth/**
+- Route: **/staff/auth/**
 
 - Method: **GET**
 
@@ -12,7 +12,7 @@ This page contains information on how to use the User API
 
 - Example:
 	- Request:
-		- **GET** at `http://localhost:8000/employee/auth/`
+		- **GET** at `http://localhost:8000/staff/auth/`
 	- Response:
 	```json
 	true
@@ -20,7 +20,7 @@ This page contains information on how to use the User API
 
 ## Registering a user
 
-- Route: **/employee/auth/register**
+- Route: **/staff/auth/register**
 
 - Method: **POST**
 
@@ -33,12 +33,13 @@ This page contains information on how to use the User API
 - Requires authorization: **no**
 
 - Notes:
-	- Will send an email using the OWNER_EMAIL and OWNER_PASS enviroment variables to the VERIFIER_EMAIL.
+	- Will send an email using the `OWNER_EMAIL` and `OWNER_PASS` environment variables to the `VERIFIER_EMAIL`.
 	- Will throw an error if there is a duplicate email
+	- Will set the default role to `Waiter`
 
 - Example:
 	- Request:
-		- **POST** at `http://localhost:8000/employee/auth/register`
+		- **POST** at `http://localhost:8000/staff/auth/register`
 		- Body:
 	```json
 	{
@@ -54,7 +55,7 @@ This page contains information on how to use the User API
 
 
 ## Logging in a user
-- Route: **/employee/auth/login/**
+- Route: **/staff/auth/login/**
 
 - Method: **POST**
 
@@ -67,7 +68,7 @@ This page contains information on how to use the User API
 
 - Example:
 	- Request:
-		- **POST** at `http://localhost:8000/employee/auth/login/`
+		- **POST** at `http://localhost:8000/staff/auth/login/`
 		- Body:
 	```json
 	{
@@ -83,7 +84,7 @@ This page contains information on how to use the User API
 	```
 
 ## Logging out a user
-- Route: **/employee/auth/logout/**
+- Route: **/staff/auth/logout/**
 
 - Method: **GET**
 
@@ -93,7 +94,7 @@ This page contains information on how to use the User API
 
 - Example:
 	- Request:
-		- **GET** at `http://localhost:8000/employee/auth/logout/`
+		- **GET** at `http://localhost:8000/staff/auth/logout/`
 	- Response:
 
 	```json
