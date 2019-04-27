@@ -67,8 +67,9 @@ This page contains information on how to use the Order API
 
 - Required parameters / body: **yes**
 	- Body:
-		- Comment? (String)
+		- Comment (String) - must be between 0 and 255 characters
 		- Products (Array of Products) - must be existing products
+		- Table (String) - must be an existing table
 
 - Requires authorization: **no**
 
