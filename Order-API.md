@@ -2,7 +2,7 @@ This page contains information on how to use the Order API
 
 ## Getting all orders
 
-- Route: **/orders/**
+- Route: **/orders**
 
 - Method: **GET**
 
@@ -10,7 +10,7 @@ This page contains information on how to use the Order API
 
 - Example:
 	- Request:
-		- **GET** at `http://localhost:8000/orders/`
+		- **GET** at `http://localhost:8000/orders`
 	- Response:
 	```json
     [
