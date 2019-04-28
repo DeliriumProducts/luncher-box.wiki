@@ -43,7 +43,7 @@ This page contains information on how to use the Staff API
 
 ## Checking if you are authenticated
 
-- Route: **/staff/auth/**
+- Route: **/staff/auth**
 
 - Method: **GET**
 
@@ -53,10 +53,17 @@ This page contains information on how to use the Staff API
 
 - Example:
 	- Request:
-		- **GET** at `http://localhost:8000/staff/auth/`
+		- **GET** at `http://localhost:8000/staff/auth`
 	- Response:
 	```json
-	true
+	{
+		isAuthenticated: true,
+		"user": {
+			"name": "Slavi Trifonov",
+            "email": "slavi@kukubend.bg",
+			"role": "Cook"
+		}
+	}
 	```
 
 ## Registering a user
@@ -96,7 +103,7 @@ This page contains information on how to use the Staff API
 
 
 ## Logging in a user
-- Route: **/staff/auth/login/**
+- Route: **/staff/auth/login**
 
 - Method: **POST**
 
@@ -109,7 +116,7 @@ This page contains information on how to use the Staff API
 
 - Example:
 	- Request:
-		- **POST** at `http://localhost:8000/staff/auth/login/`
+		- **POST** at `http://localhost:8000/staff/auth/login`
 		- Body:
 	```json
 	{
@@ -125,7 +132,7 @@ This page contains information on how to use the Staff API
 	```
 
 ## Logging out a user
-- Route: **/staff/auth/logout/**
+- Route: **/staff/auth/logout**
 
 - Method: **GET**
 
@@ -135,7 +142,7 @@ This page contains information on how to use the Staff API
 
 - Example:
 	- Request:
-		- **GET** at `http://localhost:8000/staff/auth/logout/`
+		- **GET** at `http://localhost:8000/staff/auth/logout`
 	- Response:
 
 	```json
