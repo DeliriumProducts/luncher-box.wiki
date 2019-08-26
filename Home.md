@@ -139,7 +139,7 @@ BACKEND_URL=http://backend:8000
 SOCKET_URL=http://backend:8000
 ```
 
-3. Use `docker-compose` to bring start the server
+3. Use `docker-compose` to start the server
 ```sh
 docker-compose up # for dev
 docker-compose -f docker-compose.prod.yaml # for prod
