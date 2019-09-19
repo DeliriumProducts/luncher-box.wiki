@@ -57,7 +57,7 @@ This page contains information on how to use the Staff API
 	- Response:
 	```json
 	{
-		isAuthenticated: true,
+		"isAuthenticated": true,
 		"user": {
 			"name": "Slavi Trifonov",
             "email": "slavi@kukubend.bg",
