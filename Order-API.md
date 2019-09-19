@@ -128,7 +128,7 @@ This page contains information on how to use the Order API
 
 Sets the customerId of the sent orderIds to the newest customerId (updates socket connection).
 
-- Message: ** update_customer_id**
+- Message: **update_customer_id**
 
 - Method: **Socket Emit**
 
